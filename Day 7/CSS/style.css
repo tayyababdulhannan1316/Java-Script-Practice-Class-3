@@ -1,0 +1,31 @@
+.navbar{
+    background-color: #1d3459 !important;
+}
+footer{
+    background-color: #1d3459 !important;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+main{
+    flex:1 0 auto;
+}
+.border{
+    border-color: #1d3459 !important;
+}
+.originalStringBox{
+    background-color: #1d3459 !important;
+
+}
+.buttons{
+    .btn{
+        margin-bottom: 10px;
+        min-width: 45%;
+        &:last-child{
+            margin-bottom: 0;
+        }
+    }
+}
